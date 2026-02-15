@@ -1,0 +1,9 @@
+Video URL:
+https://ruckduckco.github.io/player/?list=https://raw.githubusercontent.com/ruckduckco/eee088b91b6512e3/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://ruckduckco.github.io/player/?list=https://raw.githubusercontent.com/ruckduckco/eee088b91b6512e3/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Signs & Songs): https://user-images.lasyhost.tech/subtitles/e6e1d09da9e15f2095d41bab704deb96.ass
+  - eng (Dialogue): https://user-images.lasyhost.tech/subtitles/a2e7b36aff8a2fdd1193cf8ad2ae9eb2.ass
